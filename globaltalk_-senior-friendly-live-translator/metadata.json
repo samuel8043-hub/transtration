@@ -1,0 +1,8 @@
+
+{
+  "name": "GlobalTalk: Senior-Friendly Live Translator",
+  "description": "A bidirectional travel translator designed for seniors, featuring large buttons, high-contrast UI, and real-time speech-to-speech translation using Gemini Native Audio.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
